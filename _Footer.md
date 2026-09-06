@@ -1,0 +1,1 @@
+AI DLP Proxy · [README](https://github.com/fabriziosalmi/aidlp#readme) · [Documentation](https://fabriziosalmi.github.io/aidlp/) · [Issues](https://github.com/fabriziosalmi/aidlp/issues) · Egress only: responses are not inspected
